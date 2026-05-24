@@ -1,0 +1,3 @@
+display_name: Research Project Ops
+short_description: Package results, audit claims, and write research pivot memos.
+default_prompt: Audit this research project’s evidence, claims, and next-step plan.
